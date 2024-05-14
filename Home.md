@@ -1,2 +1,2 @@
 ## Niño3 SSTA variance sing 30-year epochs.
-<iframe title="Required Ensemble Size (RES) for Nino3 SSTA variance" aria-label="Dot Plot" id="datawrapper-chart-KQb6w" src="https://datawrapper.dwcdn.net/KQb6w/1/" scrolling="no" frameborder="0" style="border: none;" width="600" height="1296" data-external="1"></iframe>
+<div style="min-height:1296px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/KQb6w/embed.js?v=1" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/KQb6w/full.png" alt="" /></noscript></div>
